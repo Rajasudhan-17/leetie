@@ -4,7 +4,7 @@
 // Tags     : Array, Hash Table, Counting
 // Link     : https://leetcode.com/problems/find-lucky-integer-in-an-array/
 // Runtime  : 0 ms (beats 0%)
-// Memory   : 42040000 (beats 0%)
+// Memory   : 41804000 (beats 0%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -18,7 +18,7 @@ class Solution {
             map.put(i,map.getOrDefault(i,0)+1);
         }
         for(Map.Entry<Integer,Integer> entry:map.entrySet()){
-            if(entry.getValue()==entry.getKey()){
+            if(entry.getValue().equals(entry.getKey())){
                 lucky=Math.max(lucky,entry.getValue());
             }
         }
