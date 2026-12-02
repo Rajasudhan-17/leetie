@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Array, Hash Table, Counting
 // Link     : https://leetcode.com/problems/find-lucky-integer-in-an-array/
-// Runtime  : 0 ms (beats 0%)
-// Memory   : 41804000 (beats 0%)
+// Runtime  : 8 ms (beats 17%)
+// Memory   : 44828000 (beats 45%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
