@@ -3,20 +3,18 @@
 -- Difficulty: Medium
 -- Tags     : Database
 -- Link     : https://leetcode.com/problems/department-highest-salary/
--- Runtime  : 1075 ms (beats 30%)
+-- Runtime  : 692 ms (beats 78%)
 -- Memory   : 0B (beats 100%)
 -- Language : mysql
 -- Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 -- Synced by: leetie
 -- ──────────────────────────────────────────────────
 
-SELECT d.name AS Department, 
-       e.name AS Employee, 
-       e.salary AS Salary
+SELECT d.name AS Department, e.name AS Employee, e.salary AS Salary
 FROM Employee e
 JOIN Department d ON e.departmentId = d.id
-WHERE e.salary = (
-    SELECT MAX(salary)
+WHERE (e.departmentId, e.salary) IN (
+    SELECT departmentId, MAX(salary)
     FROM Employee
-    WHERE departmentId = e.departmentId
+    GROUP BY departmentId
 );
