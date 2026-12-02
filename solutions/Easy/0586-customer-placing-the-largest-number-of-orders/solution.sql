@@ -3,12 +3,15 @@
 -- Difficulty: Easy
 -- Tags     : Database
 -- Link     : https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/
--- Runtime  : 800 ms (beats 0%)
--- Memory   : 0B (beats 0%)
+-- Runtime  : 413 ms (beats 91%)
+-- Memory   : 0B (beats 100%)
 -- Language : mysql
 -- Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 -- Synced by: leetie
 -- ──────────────────────────────────────────────────
 
-# Write your MySQL query statement below
-select MAX(customer_number) from Orders;
+select customer_number 
+from Orders 
+group by customer_number 
+order by count(order_number) desc 
+limit 1;
