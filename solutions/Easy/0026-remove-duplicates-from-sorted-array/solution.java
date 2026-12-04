@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Array, Two Pointers
 // Link     : https://leetcode.com/problems/remove-duplicates-from-sorted-array/
-// Runtime  : 1 ms (beats 77%)
-// Memory   : 46848000 (beats 24%)
+// Runtime  : 1 ms (beats 96%)
+// Memory   : 46280000 (beats 55%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -12,15 +12,13 @@
 
 class Solution {
     public int removeDuplicates(int[] nums) {
-        if(nums.length==0) return 0;
-        int i=0;
-        for(int j=1;j<nums.length;j++){
-            if(nums[i]!=nums[j]){
-                i++;
-                nums[i]=nums[j];
+        int pt=1;
+        for(int i=1;i<nums.length;i++){
+            if(nums[i]!=nums[i-1]){
+                nums[pt]=nums[i];
+                pt++;
             }
-            
         }
-        return i+1;
+        return pt;
     }
 }
