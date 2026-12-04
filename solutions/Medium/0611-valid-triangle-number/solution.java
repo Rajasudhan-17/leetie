@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Array, Two Pointers, Binary Search, Greedy, Sorting
 // Link     : https://leetcode.com/problems/valid-triangle-number/
-// Runtime  : 27 ms (beats 89%)
-// Memory   : 45524000 (beats 77%)
+// Runtime  : 2 ms (beats 0%)
+// Memory   : 42072000 (beats 0%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -12,20 +12,21 @@
 
 class Solution {
     public int triangleNumber(int[] nums) {
-        java.util.Arrays.sort(nums);
-        int count = 0;
-        for (int i = nums.length - 1; i >= 2; i--) {
-            int left = 0;
-            int right = i - 1;
-            while (left < right) {
-                if (nums[left] + nums[right] > nums[i]) {
-                    count += (right - left);
+        Arrays.sort(nums);
+        int cnt=0;
+        for(int i=0;i<nums.length-2;i++){
+            int left=i+1;
+            int right=nums.length-1;
+            while(left<right){
+                if(nums[i]+nums[left]>nums[right]){
+                    cnt++;
                     right--;
-                } else {
+                }
+                else {
                     left++;
                 }
             }
         }
-        return count;
+        return cnt;
     }
 }
