@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Array, Two Pointers
 // Link     : https://leetcode.com/problems/remove-element/
-// Runtime  : 0 ms (beats 0%)
-// Memory   : 41556000 (beats 0%)
+// Runtime  : 0 ms (beats 100%)
+// Memory   : 43224000 (beats 29%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
