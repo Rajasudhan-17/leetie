@@ -4,7 +4,7 @@
 // Tags     : Array, Two Pointers
 // Link     : https://leetcode.com/problems/remove-element/
 // Runtime  : 0 ms (beats 0%)
-// Memory   : 42112000 (beats 0%)
+// Memory   : 41556000 (beats 0%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -18,10 +18,10 @@ class Solution {
             if(nums[i]!=val){
                 nums[pt]=nums[i];
                 pt++;
-                res++;
+                
             }
 
         }
-        return res;
+        return pt;
     }
 }
