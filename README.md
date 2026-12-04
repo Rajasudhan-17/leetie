@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 246 Solved
+## Progress Summary: 247 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -203,6 +203,7 @@
 | recyclable-and-low-fat-products | Recyclable and Low Fat Products | Easy | mysql | [Problem](https://leetcode.com/problems/recyclable-and-low-fat-products/) | [Solution](./solutions/Easy/1757-recyclable-and-low-fat-products/solution.sql) |
 | redundant-connection | Redundant Connection | Medium | java | [Problem](https://leetcode.com/problems/redundant-connection/) | [Solution](./solutions/Medium/0684-redundant-connection/solution.java) |
 | remove-duplicates-from-sorted-array | Remove Duplicates from Sorted Array | Easy | java | [Problem](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | [Solution](./solutions/Easy/0026-remove-duplicates-from-sorted-array/solution.java) |
+| remove-element | Remove Element | Easy | java | [Problem](https://leetcode.com/problems/remove-element/) | [Solution](./solutions/Easy/0027-remove-element/solution.java) |
 | remove-k-digits | 402. Remove K Digits | Medium | java | [Problem](https://leetcode.com/problems/remove-k-digits/) | [Solution](./solutions/Medium/0402-remove-k-digits/solution.java) |
 | repeated-dna-sequences | Repeated DNA Sequences | Medium | java | [Problem](https://leetcode.com/problems/repeated-dna-sequences/) | [Solution](./solutions/Medium/0187-repeated-dna-sequences/solution.java) |
 | repeated-substring-pattern | Repeated Substring Pattern | Easy | java | [Problem](https://leetcode.com/problems/repeated-substring-pattern/) | [Solution](./solutions/Easy/0459-repeated-substring-pattern/solution.java) |
