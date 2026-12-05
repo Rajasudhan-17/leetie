@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Array, Two Pointers, Sorting
 // Link     : https://leetcode.com/problems/3sum/
-// Runtime  : 33 ms (beats 73%)
-// Memory   : 58316000 (beats 90%)
+// Runtime  : 1 ms (beats 0%)
+// Memory   : 41808000 (beats 0%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -15,6 +15,7 @@ class Solution {
         Arrays.sort(nums);
         List<List<Integer>> res=new ArrayList<>();
         for(int i=0;i<nums.length-2;i++){
+            if(nums[i]>0) break;
             if(i>0 && nums[i]==nums[i-1]) continue;
             int left=i+1;
             int right=nums.length-1;
