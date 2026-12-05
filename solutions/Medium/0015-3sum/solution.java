@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Array, Two Pointers, Sorting
 // Link     : https://leetcode.com/problems/3sum/
-// Runtime  : 1 ms (beats 0%)
-// Memory   : 41808000 (beats 0%)
+// Runtime  : 31 ms (beats 84%)
+// Memory   : 58256000 (beats 92%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
