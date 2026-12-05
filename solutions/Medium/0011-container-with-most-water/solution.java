@@ -4,7 +4,7 @@
 // Tags     : Array, Two Pointers, Greedy
 // Link     : https://leetcode.com/problems/container-with-most-water/
 // Runtime  : 5 ms (beats 84%)
-// Memory   : 76804000 (beats 61%)
+// Memory   : 76756000 (beats 73%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -12,14 +12,13 @@
 
 class Solution {
     public int maxArea(int[] height) {
-        int n=height.length;
         int left=0;
-        int right=n-1;
-        int maxArea=0;
+        int right=height.length-1;
+        int water=0;
         while(left<right){
             int width=right-left;
-            int minHeight=Math.min(height[left],height[right]);
-            maxArea=Math.max(maxArea,width*minHeight);
+            int min=Math.min(height[left],height[right]);
+            water=Math.max(water,width*min);
             if(height[left]<height[right]){
                 left++;
             }
@@ -27,6 +26,6 @@ class Solution {
                 right--;
             }
         }
-        return maxArea;
+        return water;
     }
 }
