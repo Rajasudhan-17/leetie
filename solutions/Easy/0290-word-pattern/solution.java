@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Hash Table, String
 // Link     : https://leetcode.com/problems/word-pattern/
-// Runtime  : 1 ms (beats 92%)
-// Memory   : 41872000 (beats 97%)
+// Runtime  : 0 ms (beats 0%)
+// Memory   : 42368000 (beats 0%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -12,25 +12,22 @@
 
 class Solution {
     public boolean wordPattern(String pattern, String s) {
-        int n = pattern.length();
-        String[] arr = s.split(" ");
-        if (n != arr.length) return false;
-        HashMap<Character, String> map = new HashMap<>();
-        for (int i = 0; i < n; i++) {
-            char c = pattern.charAt(i);
-            String word = arr[i];
-            if (map.containsKey(c)) {
-                if (!map.get(c).equals(word)) {
+        String[] words=s.trim().split(" ");
+        if(pattern.length()!=words.length) return false;
+        HashMap<Character,String> map=new HashMap<>();
+        for(int i=0;i<pattern.length();i++){
+            if(map.containsKey(pattern.charAt(i))){
+                if(!words[i].equals(map.get(pattern.charAt(i)))){
                     return false;
                 }
-            } else {
-                if (map.containsValue(word)) {
-                    return false;
                 }
-                map.put(c, word);
+                else{
+                    if(map.containsValue(words[i])){
+                        return false;
+                    }
+                    map.put(pattern.charAt(i),words[i]);
             }
         }
-
         return true;
     }
 }
