@@ -3,44 +3,42 @@
 // Difficulty: Easy
 // Tags     : Array, Hash Table, Two Pointers, Binary Search, Sorting
 // Link     : https://leetcode.com/problems/intersection-of-two-arrays/
-// Runtime  : 7 ms (beats 15%)
-// Memory   : 44380000 (beats 76%)
+// Runtime  : 3 ms (beats 63%)
+// Memory   : 44080000 (beats 94%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
 // ──────────────────────────────────────────────────
 
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
 class Solution {
     public int[] intersection(int[] nums1, int[] nums2) {
-        Arrays.sort(nums1);
-        Arrays.sort(nums2);
+        Map<Integer, Boolean> seen = new HashMap<>();
+        List<Integer> resultList = new ArrayList<>();
 
-        List<Integer> list = new ArrayList<>();
-        int pt1 = 0;
-        int pt2 = 0;
+        // Record every unique number from nums1
+        for (int num : nums1) {
+            seen.put(num, true);
+        }
 
-        while (pt1 < nums1.length && pt2 < nums2.length) {
-            if (nums1[pt1] == nums2[pt2]) {
-                int matched = nums1[pt1];
-                list.add(matched);
-
-                while (pt1 < nums1.length && nums1[pt1] == matched) {
-                    pt1++;
-                }
-                while (pt2 < nums2.length && nums2[pt2] == matched) {
-                    pt2++;
-                }
-            } else if (nums1[pt1] < nums2[pt2]) {
-                pt1++;
-            } else {
-                pt2++;
+        // Check nums2 against the map and mark as false once added to avoid duplicates
+        for (int num : nums2) {
+            if (seen.getOrDefault(num, false)) {
+                resultList.add(num);
+                seen.put(num, false); 
             }
         }
 
-        int[] arr = new int[list.size()];
-        for (int i = 0; i < list.size(); i++) {
-            arr[i] = list.get(i);
+        // Convert List<Integer> to int[]
+        int[] result = new int[resultList.size()];
+        for (int i = 0; i < resultList.size(); i++) {
+            result[i] = resultList.get(i);
         }
-        return arr;
+
+        return result;
     }
 }
