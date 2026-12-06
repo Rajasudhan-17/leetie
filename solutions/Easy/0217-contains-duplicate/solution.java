@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Array, Hash Table, Sorting
 // Link     : https://leetcode.com/problems/contains-duplicate/
-// Runtime  : 21 ms (beats 32%)
-// Memory   : 107812000 (beats 40%)
+// Runtime  : 19 ms (beats 54%)
+// Memory   : 107652000 (beats 54%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
