@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Hash Table, String, Counting
 // Link     : https://leetcode.com/problems/ransom-note/
-// Runtime  : 18 ms (beats 29%)
-// Memory   : 46532000 (beats 33%)
+// Runtime  : 0 ms (beats 0%)
+// Memory   : 42192000 (beats 0%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -16,20 +16,17 @@ class Solution {
             return false;
         }
 
-        HashMap<Character, Integer> counts = new HashMap<>();
+        int[] freq = new int[26];
 
         for (int i = 0; i < magazine.length(); i++) {
-            char ch = magazine.charAt(i);
-            counts.put(ch, counts.getOrDefault(ch, 0) + 1);
+            freq[magazine.charAt(i) - 'a']++;
         }
 
         for (int i = 0; i < ransomNote.length(); i++) {
-            char ch = ransomNote.charAt(i);
-            int remaining = counts.getOrDefault(ch, 0);
-            if (remaining == 0) {
+            int idx = ransomNote.charAt(i) - 'a';
+            if (--freq[idx] < 0) {
                 return false;
             }
-            counts.put(ch, remaining - 1);
         }
 
         return true;
