@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm
 // Link     : https://leetcode.com/problems/majority-element-ii/
-// Runtime  : 16 ms (beats 21%)
-// Memory   : 50584000 (beats 97%)
+// Runtime  : 14 ms (beats 42%)
+// Memory   : 50772000 (beats 94%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
