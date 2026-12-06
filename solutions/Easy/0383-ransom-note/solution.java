@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Hash Table, String, Counting
 // Link     : https://leetcode.com/problems/ransom-note/
-// Runtime  : 0 ms (beats 0%)
-// Memory   : 42192000 (beats 0%)
+// Runtime  : 3 ms (beats 52%)
+// Memory   : 45572000 (beats 96%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
