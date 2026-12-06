@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Array, Hash Table, Sorting, Counting, Boyer–Moore Majority Vote Algorithm
 // Link     : https://leetcode.com/problems/majority-element-ii/
-// Runtime  : 0 ms (beats 0%)
-// Memory   : 42032000 (beats 0%)
+// Runtime  : 16 ms (beats 21%)
+// Memory   : 50584000 (beats 97%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -16,9 +16,12 @@ class Solution {
         HashMap<Integer,Integer> map=new HashMap<>();
         int val=nums.length/3;
         for(int i:nums){
-            int curr=map.getOrDefault(i,0)+1;
-            if(curr>val && !map.containsKey(i)) res.add(i);
-            map.put(i,curr);
+            map.put(i,map.getOrDefault(i,0)+1);
+        }
+        for(Map.Entry<Integer,Integer> entry:map.entrySet()){
+            if(entry.getValue()>val){
+                res.add(entry.getKey());
+            }
         }
         return res;
     }
