@@ -4,7 +4,7 @@
 // Tags     : Hash Table, String, Sorting
 // Link     : https://leetcode.com/problems/valid-anagram/
 // Runtime  : 25 ms (beats 6%)
-// Memory   : 45620000 (beats 48%)
+// Memory   : 46232000 (beats 17%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
