@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect
 // Link     : https://leetcode.com/problems/top-k-frequent-elements/
-// Runtime  : 11 ms (beats 96%)
-// Memory   : 47712000 (beats 33%)
+// Runtime  : 17 ms (beats 28%)
+// Memory   : 47148000 (beats 48%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
@@ -12,33 +12,29 @@
 
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
-        Map<Integer, Integer> countMap = new HashMap<>();
-        for (int num : nums) {
-            countMap.put(num, countMap.getOrDefault(num, 0) + 1);
-        }
-
-        List<Integer>[] buckets = new List[nums.length + 1];
-        for (int key : countMap.keySet()) {
-            int frequency = countMap.get(key);
-            if (buckets[frequency] == null) {
-                buckets[frequency] = new ArrayList<>();
-            }
-            buckets[frequency].add(key);
-        }
-
-        int[] result = new int[k];
-        int counter = 0;
-        for (int i = buckets.length - 1; i >= 0 && counter < k; i--) {
-            if (buckets[i] != null) {
-                for (int num : buckets[i]) {
-                    result[counter++] = num;
-                    if (counter == k) {
-                        return result;
-                    }
-                }
-            }
+        int max = 0;
+        HashMap<Integer, Integer> map = new HashMap<>();
+        
+        // 1. Count frequencies and find the max frequency
+        for (int i : nums) {
+            map.put(i, map.getOrDefault(i, 0) + 1);
+            max = Math.max(max, map.get(i));
         }
         
-        return result;
+        // 2. Scan down from max frequency to 1, checking all map entries each time
+        int[] res = new int[k];
+        int idx = 0;
+        
+        while (idx < k && max > 0) {
+            for (Map.Entry<Integer, Integer> entry : map.entrySet()) {
+                if (entry.getValue() == max) {
+                    res[idx++] = entry.getKey();
+                    if (idx == k) break;
+                }
+            }
+            max--;
+        }
+        
+        return res;
     }
 }
