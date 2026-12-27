@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Hash Table, String, Sliding Window
 // Link     : https://leetcode.com/problems/longest-substring-without-repeating-characters/
-// Runtime  : 67 ms (beats 46%)
-// Memory   : 47468000 (beats 42%)
+// Runtime  : 70 ms (beats 27%)
+// Memory   : 47696000 (beats 16%)
 // Language : java
 // Copyright: (c) 2026 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
