@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Array, Sliding Window
 // Link     : https://leetcode.com/problems/maximum-average-subarray-i/
-// Runtime  : 0 ms (beats 0%)
-// Memory   : 44788000 (beats 0%)
+// Runtime  : 6 ms (beats 14%)
+// Memory   : 69408000 (beats 12%)
 // Language : java
 // Copyright: (c) 2027 Rajasudhan-17. All rights reserved.
 // Synced by: leetie
